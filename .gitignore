@@ -1,0 +1,21 @@
+.blood/
+*.exe
+*.dll
+*.pdb
+*.lib
+*.exp
+*.o
+*.obj
+/vein
+
+# Rebuilt by ./Vein.md
+/vein.so
+/vein.wasm
+/main.blood
+/host.mjs
+/index.html
+/serve.mjs
+/meeting.test.mjs
+
+# Secrets
+*.env
